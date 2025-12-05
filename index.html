@@ -1,0 +1,325 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="robots" content="noindex, nofollow">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    
+    <title>I Never Stop Until I Own One - JLAB Bike Community</title>
+    <link rel="stylesheet" href="css/style.css?v=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+</head>
+<body>
+    <script>
+        if (self !== top) {
+            top.location = self.location;
+        }
+    </script>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-bicycle"></i> JLAB COMMUNITY
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#community" class="nav-link">Community</a></li>
+                <li><a href="#submit" class="nav-link">Submit</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="parallax-bike"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">I Never Stop Until I Own One</h1>
+            <p class="hero-subtitle">Send your bike photo and I'll feature it on our community wall!</p>
+            <button class="cta-button" onclick="openSubmitModal()">
+                <i class="fas fa-camera"></i> Send Your Bike Photo!
+            </button>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- JLAB Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">JLAB Bike Gallery</h2>
+            <p class="section-subtitle">Explore our collection of stunning JLAB bikes</p>
+            
+            <!-- Image Carousel -->
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-slide">
+                    <img src="img/jlab (1).jpg" alt="JLAB Bike 1" class="carousel-image active">
+                    <img src="img/jlab (2).jpg" alt="JLAB Bike 2" class="carousel-image">
+                    <img src="img/jlab (3).jpg" alt="JLAB Bike 3" class="carousel-image">
+                    <img src="img/jlab (4).jpg" alt="JLAB Bike 4" class="carousel-image">
+                    <img src="img/jlab (5).jpg" alt="JLAB Bike 5" class="carousel-image">
+                </div>
+                <button class="carousel-btn next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-indicators">
+                    <span class="indicator active" onclick="goToSlide(0)"></span>
+                    <span class="indicator" onclick="goToSlide(1)"></span>
+                    <span class="indicator" onclick="goToSlide(2)"></span>
+                    <span class="indicator" onclick="goToSlide(3)"></span>
+                    <span class="indicator" onclick="goToSlide(4)"></span>
+                </div>
+            </div>
+
+            <!-- Grid Gallery -->
+            <div class="gallery-grid">
+                <!-- Images 6-18 will be displayed here -->
+                <div class="gallery-item" data-bike="jlab-6">
+                    <img src="img/jlab (6).jpg" alt="JLAB Bike 6">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-7">
+                    <img src="img/jlab (7).jpg" alt="JLAB Bike 7">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-8">
+                    <img src="img/jlab (8).jpg" alt="JLAB Bike 8">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-9">
+                    <img src="img/jlab (9).jpg" alt="JLAB Bike 9">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-10">
+                    <img src="img/jlab (10).jpg" alt="JLAB Bike 10">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-11">
+                    <img src="img/jlab (11).jpg" alt="JLAB Bike 11">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-12">
+                    <img src="img/jlab (12).jpg" alt="JLAB Bike 12">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-13">
+                    <img src="img/jlab (13).jpg" alt="JLAB Bike 13">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-14">
+                    <img src="img/jlab (14).jpg" alt="JLAB Bike 14">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-15">
+                    <img src="img/jlab (15).jpg" alt="JLAB Bike 15">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-16">
+                    <img src="img/jlab (16).jpg" alt="JLAB Bike 16">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-17">
+                    <img src="img/jlab (17).jpg" alt="JLAB Bike 17">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-bike="jlab-18">
+                    <img src="img/jlab (18).jpg" alt="JLAB Bike 18">
+                    <div class="overlay">
+                        <h3>JLAB Rider</h3>
+                        <p>Community Submission</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Showcase Section -->
+    <section id="community" class="community-section">
+        <div class="container">
+            <h2 class="section-title">Featured Riders & Their JLAB Bikes</h2>
+            <p class="section-subtitle">Amazing submissions from our bike community</p>
+            
+            <div class="community-grid" id="communityGrid">
+                <div class="community-placeholder">
+                    <i class="fas fa-camera"></i>
+                    <h3>Your Bike Could Be Here!</h3>
+                    <p>Be the first to get featured. Send us your JLAB bike photo!</p>
+                    <button class="submit-btn-small" onclick="openSubmitModal()">
+                        Submit Your Photo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Submit Section -->
+    <section id="submit" class="submit-section">
+        <div class="container">
+            <h2 class="section-title">Share Your JLAB Story</h2>
+            <div class="submit-content">
+                <div class="submit-info">
+                    <h3>Get Featured on Our Community Wall!</h3>
+                    <p>We love seeing your JLAB bikes in action. Whether you're cruising through the city or showing off your custom build, we want to feature your ride!</p>
+                    
+                    <div class="submit-steps">
+                        <div class="step">
+                            <i class="fas fa-camera"></i>
+                            <h4>1. Take a Photo</h4>
+                            <p>Capture your JLAB bike in good lighting</p>
+                        </div>
+                        <div class="step">
+                            <i class="fab fa-instagram"></i>
+                            <h4>2. Send to Instagram</h4>
+                            <p>DM me @SHASLIBANSI</p>
+                        </div>
+                        <div class="step">
+                            <i class="fas fa-star"></i>
+                            <h4>3. Get Featured</h4>
+                            <p>See your bike on our community wall!</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="submit-cta">
+                    <div class="instagram-card">
+                        <i class="fab fa-instagram"></i>
+                        <h3>Ready to Share?</h3>
+                        <p>Send us your best JLAB bike photo on Instagram!</p>
+                        <a href="https://www.instagram.com/shaslibansi?igsh=Zng3d3pyd3p6MzM3" target="_blank" class="instagram-btn">
+                            <i class="fab fa-instagram"></i> Message Us on Instagram
+                        </a>
+                        <small>Don't forget to include your name and bike model!</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Join the Community</h3>
+                    <p>Connect with fellow JLAB riders and share your cycling journey!</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/shaslibansi?igsh=Zng3d3pyd3p6MzM3" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/18AKXBxGZr/" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#gallery">Bike Gallery</a></li>
+                        <li><a href="#community">Community</a></li>
+                        <li><a href="#submit">Submit Photo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Inspiration</h3>
+                    <p>"Every ride tells a story. Every bike has a soul. Share yours with the world."</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 JLAB Community. Built with <i class="fas fa-heart"></i> for bike lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Submit Modal -->
+    <div id="submitModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSubmitModal()">&times;</span>
+            <h2>Send Your Bike Photo!</h2>
+            <div class="modal-body">
+                <div class="instagram-promo">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Share Your JLAB Story</h3>
+                    <p>Send us your best JLAB bike photo via Instagram DM!</p>
+                    
+                    <div class="submission-guidelines">
+                        <h4>What to include:</h4>
+                        <ul>
+                            <li>📸 Clear photo of your JLAB bike</li>
+                            <li>📝 Your name (or Instagram handle)</li>
+                            <li>🚴‍♂️ Bike model (if known)</li>
+                            <li>📍 Where you ride (optional)</li>
+                            <li>💬 Short story about your bike (optional)</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://www.instagram.com/shaslibansi?igsh=Zng3d3pyd3p6MzM3" target="_blank" class="instagram-modal-btn">
+                        <i class="fab fa-instagram"></i> Send via Instagram DM
+                    </a>
+                    
+                    <p class="note">We'll feature your submission in our community showcase!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
